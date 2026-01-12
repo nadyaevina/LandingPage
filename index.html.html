@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadyshop | Upgrade OOTD Kamu!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .font-serif-italic {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+        .bg-vibe-gradient {
+            background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+        }
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="bg-vibe-gradient min-h-screen text-stone-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 glass-card px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold tracking-tighter text-stone-900 uppercase italic">NADY<span class="text-amber-700">SHOP</span></h1>
+            <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wider">
+                <a href="#" class="hover:text-amber-700 transition">Home</a>
+                <a href="#koleksi" class="hover:text-amber-700 transition">Koleksi</a>
+                <a href="#features" class="hover:text-amber-700 transition">Benefit</a>
+                <a href="#contact" class="hover:text-amber-700 transition">Kontak</a>
+            </div>
+            <a href="https://wa.me/6281939845050" class="bg-stone-900 text-white px-6 py-2.5 rounded-full text-xs font-bold hover:bg-amber-800 transition shadow-lg uppercase tracking-widest">
+                Chat Nadya
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-6xl mx-auto px-6 py-16 md:py-32 flex flex-col items-center text-center">
+        <div class="inline-flex items-center px-4 py-2 mb-8 text-xs font-bold tracking-[0.2em] text-amber-900 uppercase bg-amber-200/50 rounded-full border border-amber-300">
+            <span class="relative flex h-2 w-2 mr-3">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-600"></span>
+            </span>
+            Katalog Terbaru Januari 2026
+        </div>
+        <h1 class="text-5xl md:text-8xl font-extrabold leading-[1.1] mb-8 text-stone-900">
+            Upgrade OOTD Tanpa <br> <span class="text-amber-700 font-serif-italic">Bikin Dompet Menjerit!</span>
+        </h1>
+        <p class="text-lg md:text-2xl text-stone-600 max-w-3xl mb-12 leading-relaxed">
+            Selamat datang di <span class="font-bold text-stone-900">Nadyshop</span>! Tampil makin <span class="italic font-semibold text-stone-900">slay</span> dengan koleksi fashion up-to-date. Gaya selebgram idaman, harga tetap ramah kantong mahasiswa.
+        </p>
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+            <a href="#koleksi" class="bg-stone-900 text-white px-10 py-5 rounded-2xl font-bold text-lg hover:bg-stone-800 transition-all shadow-2xl hover:shadow-stone-400 text-center">
+                Lihat Katalog ?
+            </a>
+            <a href="https://instagram.com/naddd_yae" class="glass-card px-10 py-5 rounded-2xl font-bold text-lg hover:bg-white transition-all flex items-center justify-center border-stone-300">
+                <i class="fab fa-instagram mr-3 text-xl"></i> @naddd_yae
+            </a>
+        </div>
+    </header>
+
+    <!-- Koleksi Katalog Lengkap -->
+    <section id="koleksi" class="max-w-6xl mx-auto px-6 py-20 border-t border-stone-200">
+        <div class="flex flex-col items-center text-center mb-16">
+            <h2 class="text-4xl md:text-6xl font-bold text-stone-900 mb-4 uppercase">New Arrivals</h2>
+            <p class="text-stone-600 max-w-xl">Dari daily wear sampai outfit pesta, temukan koleksi terbaru Nadyshop yang dijamin bikin kamu jadi pusat perhatian.</p>
+        </div>
+
+        <!-- Baju / Tops -->
+        <div class="mb-16">
+            <h3 class="text-2xl font-bold text-stone-800 mb-8 border-l-4 border-amber-700 pl-4">Atasan & Baju Terkini</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop" alt="Baju Atasan Trendy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-stone-900/80 text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase">Trending</div>
+                    </div>
+                    <h4 class="font-bold text-lg">Oversized Earthy Tee</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 89.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=1000&auto=format&fit=crop" alt="Blouse Minimalis" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Minimalist Linen Shirt</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 125.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=1000&auto=format&fit=crop" alt="Knitwear Baju" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Creamy Knit Pullover</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 115.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1598033129183-c4f50c717658?q=80&w=1000&auto=format&fit=crop" alt="Graphic Tee" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Retro Graphic Tee</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 95.000</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dress -->
+        <div class="mb-16">
+            <h3 class="text-2xl font-bold text-stone-800 mb-8 border-l-4 border-amber-700 pl-4">Dress Cantik & Aesthetic</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1000&auto=format&fit=crop" alt="Midi Dress" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-amber-700 text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase">Must Have</div>
+                    </div>
+                    <h4 class="font-bold text-lg">Floral Midi Dress</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 189.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" alt="Satin Dress" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Silk Satin Slip Dress</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 210.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1612336307429-8a898d10e223?q=80&w=1000&auto=format&fit=crop" alt="Summer Dress" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Polkadot Summer Dress</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 175.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?q=80&w=1000&auto=format&fit=crop" alt="Minimalist Dress" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Pure White Maxi Dress</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 199.000</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rok (Polos & Motif) -->
+        <div class="mb-16">
+            <h3 class="text-2xl font-bold text-stone-800 mb-8 border-l-4 border-amber-700 pl-4">Rok Polos & Motif</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=1000&auto=format&fit=crop" alt="Rok Polos" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-amber-700 text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase">Polos</div>
+                    </div>
+                    <h4 class="font-bold text-lg">Basic A-Line Skirt</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 110.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?q=80&w=1000&auto=format&fit=crop" alt="Rok Plisket" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Pleated Nude Skirt</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 135.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1577900232427-18219b9166a0?q=80&w=1000&auto=format&fit=crop" alt="Rok Motif" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-stone-900 text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase">Motif</div>
+                    </div>
+                    <h4 class="font-bold text-lg">Gingham Tartan Skirt</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 125.000</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 relative shadow-md">
+                        <img src="https://images.unsplash.com/photo-1548629724-356e1873d0a5?q=80&w=1000&auto=format&fit=crop" alt="Rok Motif Bunga" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Vintage Floral Skirt</h4>
+                    <p class="text-stone-500 text-sm italic">Rp 130.000</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a href="https://wa.me/6281939845050" class="inline-block bg-amber-700 text-white px-12 py-4 rounded-full font-bold hover:bg-amber-800 transition transform hover:scale-105 shadow-lg">
+                Lihat Katalog Lengkap di WhatsApp <i class="fab fa-whatsapp ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="max-w-6xl mx-auto px-6 py-20 border-t border-stone-200">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold text-stone-900 mb-4">Kenapa Harus Nadyshop?</h2>
+            <p class="text-stone-600">Nadyshop bukan sekadar toko, tapi partner OOTD kamu.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-10">
+            <!-- Modern -->
+            <div class="glass-card p-10 rounded-[2.5rem] hover-lift shadow-sm text-center">
+                <div class="w-20 h-20 bg-amber-700 text-white rounded-3xl flex items-center justify-center text-3xl mx-auto mb-8 shadow-xl shadow-amber-200">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Always Modern</h3>
+                <p class="text-stone-600 leading-relaxed text-sm">Gak bakal FOMO! Koleksi Nadyshop selalu up-to-date ngikutin tren global yang lagi viral di TikTok & IG.</p>
+            </div>
+
+            <!-- Murah -->
+            <div class="glass-card p-10 rounded-[2.5rem] hover-lift shadow-sm text-center">
+                <div class="w-20 h-20 bg-stone-900 text-white rounded-3xl flex items-center justify-center text-3xl mx-auto mb-8 shadow-xl shadow-stone-300">
+                    <i class="fas fa-tags"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Harga Mahasiswa</h3>
+                <p class="text-stone-600 leading-relaxed text-sm">Look premium tapi harga bersahabat. Pas banget buat kamu yang mau tampil keren pas kuliah atau nongki.</p>
+            </div>
+
+            <!-- Kualitas Premium -->
+            <div class="glass-card p-10 rounded-[2.5rem] hover-lift shadow-sm text-center">
+                <div class="w-20 h-20 bg-amber-700 text-white rounded-3xl flex items-center justify-center text-3xl mx-auto mb-8 shadow-xl shadow-amber-200">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4 text-stone-900">Kualitas Premium</h3>
+                <p class="text-stone-600 leading-relaxed text-sm">Bahan pilihan yang nyaman dipakai seharian, lembut di kulit, dan gak gampang rusak meski sering dicuci.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-24">
+        <div class="bg-stone-900 rounded-[4rem] p-10 md:p-20 text-center text-white relative overflow-hidden shadow-[0_30px_60px_-15px_rgba(0,0,0,0.3)]">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-amber-700 opacity-20 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-amber-600 opacity-10 rounded-full -ml-40 -mb-40 blur-3xl"></div>
+            
+            <div class="relative z-10">
+                <h2 class="text-4xl md:text-6xl font-extrabold mb-8 leading-tight">Ready Buat Jadi <br><span class="text-amber-500 text-serif-italic lowercase tracking-wide">Pusat Perhatian?</span></h2>
+                <p class="text-stone-400 mb-12 text-lg md:text-xl max-w-2xl mx-auto">Tanya stok, konsultasi size, atau langsung order? Nadya siap bantu kamu pilih OOTD terbaik di Nadyshop!</p>
+                
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                    <a href="https://wa.me/6281939845050" class="group w-full md:w-auto bg-green-500 hover:bg-green-600 text-white px-10 py-5 rounded-2xl font-bold flex items-center justify-center transition-all hover:scale-105 shadow-xl">
+                        <i class="fab fa-whatsapp text-2xl mr-3 group-hover:rotate-12 transition-transform"></i> WhatsApp Nadya
+                    </a>
+                    <a href="https://instagram.com/naddd_yae" class="group w-full md:w-auto bg-white/10 hover:bg-white/20 backdrop-blur-md text-white px-10 py-5 rounded-2xl font-bold flex items-center justify-center transition-all border border-white/20">
+                        <i class="fab fa-instagram text-2xl mr-3 group-hover:scale-110 transition-transform"></i> Instagram Kami
+                    </a>
+                </div>
+                
+                <div class="mt-12 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-center items-center gap-8 text-stone-400 font-medium italic">
+                    <div class="flex items-center"><i class="fas fa-shipping-fast mr-2 text-amber-500"></i> Kirim se-Indonesia</div>
+                    <div class="flex items-center"><i class="fas fa-check-circle mr-2 text-amber-500"></i> Real Pict 100%</div>
+                    <div class="flex items-center"><i class="fas fa-undo mr-2 text-amber-500"></i> Garansi Retur</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-12 text-stone-500 text-sm">
+        <p class="mb-4 font-bold text-stone-900 tracking-widest uppercase italic">NADYSHOP OFFICIAL</p>
+        <p>&copy; 2026 Nadyshop Store. All Rights Reserved.</p>
+        <div class="flex justify-center space-x-6 mt-6">
+            <a href="#" class="hover:text-stone-900 transition"><i class="fab fa-tiktok"></i></a>
+            <a href="https://instagram.com/naddd_yae" class="hover:text-stone-900 transition"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-stone-900 transition"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
